@@ -6,7 +6,7 @@
 </p>
 
 <h2 align="center">Projet phare</h2>
-<table><tr><td>
+<table align="center"><tr><td>
   <h3 align="center">Yeelenlabs GTA</h3>
   <p align="center">
     <img src="https://img.shields.io/badge/Java-25-e76f00" alt="Java 25">
@@ -25,7 +25,5 @@
 <p align="center">
   <img src="./profile/stats.svg" alt="Statistiques GitHub">
   <img src="./profile/top-langs.svg" alt="Langages">
-  <img src="https://streak-stats.demolab.com?user=Abrahim-diallo&theme=tokyonight&hide_border=true&locale=fr" alt="Série de contributions">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Abrahim-diallo&theme=tokyo-night&hide_border=true" alt="Graphique d'activité">
 </p>
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120" alt="">
